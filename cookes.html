@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>أمجد مصلح الغليسي</title>
+  <style>
+    body { font-family: Tahoma, sans-serif; max-width: 540px; margin: 40px auto; background: #f4f6f8; padding: 20px; }
+    .card { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    select, input, button { padding: 10px; font-size: 15px; margin: 5px 0; border-radius: 6px; border: 1px solid #ccc; }
+    button { background: #6a4c93; color: #fff; border: none; cursor: pointer; }
+    button.danger { background: #c1121f; }
+    pre { background: #1d1e22; color: #a8ff60; padding: 12px; border-radius: 6px; overflow-x: auto; direction: ltr; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Cookies:</h2>
+    <p>time : <strong> ثانية</strong> </p>
+
+    <input type="text" id="username" placeholder="user name" />
+    <select id="themeSelect">
+      <option value="light">light</option>
+      <option value="dark">Dark</option>
+    </select>
+    <br>
+    <button onclick="savePreferences()">save cookes</button>
+    <button onclick="showCookies()">تحديث العرض</button>
+    <button class="danger" onclick="deleteCookies()">delete Cookies</button>
+    <button onclick="cookieRiskDemo()">محاكاة خطر الكوكي</button>
+    <h4>محتوى document.cookie الحالي:</h4>
+    <pre id="cookieOutput">لا توجد كوكيز محفوظة</pre>
+  </div>
+  <script src="cookes .js"></script>
+</body>
+</html>
